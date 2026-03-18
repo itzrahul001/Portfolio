@@ -68,7 +68,7 @@ const About = () => {
 
                         <div className="flex gap-4">
                             <div className="text-center">
-                                <h4 className="text-3xl font-bold text-accent">5+</h4>
+                                <h4 className="text-3xl font-bold text-accent">3+</h4>
                                 <p className="text-sm text-gray-400">Projects Completed</p>
                             </div>
                             <div className="w-px bg-gray-700"></div>
